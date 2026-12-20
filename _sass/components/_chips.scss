@@ -148,9 +148,13 @@
 .selected-pubs .pub-thumb { display: none; }
 @media (max-width: 600px) {
   .pub-list-card, .selected-pubs { padding-inline: var(--space-4); }
-  .pub-with-thumb { grid-template-columns: minmax(0, 1fr); }
-  .pub-thumb:empty { display: none; }
-  .pub-thumb img { max-width: 260px; }
+  // Stack in normal flow so a long citation cannot set the column width.
+  .pub-with-thumb { display: block; }
+  .pub-thumb img {
+    display: block;
+    max-width: min(100%, 260px);
+    margin-bottom: var(--space-4);
+  }
 }
 
 .pub-abstract p {
