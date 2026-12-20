@@ -117,6 +117,7 @@ exclude:
   - LICENSE
   - setup.sh
   - images/screenshots
+  - images/uw-w.png
   - vendor
   - .bundle
   - node_modules

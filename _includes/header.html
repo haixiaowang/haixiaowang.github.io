@@ -1,7 +1,9 @@
 <nav class="navbar sticky-top navbar-expand-md">
   <div class="container" style="max-width: var(--container-max);">
     <a class="navbar-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.name | escape }}, home">
-      <img class="uw-logo" src="{{ '/images/uw-w.png' | relative_url }}" alt="University of Washington" width="46" height="32">
+      <svg class="monogram" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true" focusable="false">
+        {% include monogram.svg %}
+      </svg>
     </a>
     <button class="navbar-toggler" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>

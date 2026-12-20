@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -22 136 136">
-  <title>University of Washington</title>
-  <style>
-    @media (prefers-color-scheme: dark) {
-      path { fill: white; }
-    }
-  </style>
-  <!-- Match the block W in images/uw-w.png without stretching it to a square. -->
-  <path fill="#4b2e83" d="M0 0H48.75V16.75H35.85L48.35 65.25L65.8 0H82.7L98.4 65.25
-    L111.35 16.75H99.5V0H135.75V16.75H125.65L105.8 91.75H79.6L67.6 45.5
-    L55.5 91.75H29.15L10.4 16.75H0Z"/>
+---
+layout: null
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 64 64" fill="white">
+  <title>H</title>
+  <rect x="-12" y="-12" width="64" height="64" rx="14" fill="{{ site.accent_color }}"/>
+  {% include monogram.svg %}
 </svg>
