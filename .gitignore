@@ -8,7 +8,7 @@ _site
 .tweet-cache
 assets/libs/
 node_modules/
-vendor
+/vendor/
 .idea
 al-folio-upgrade-report.md
 .venv/
