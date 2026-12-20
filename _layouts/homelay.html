@@ -1,0 +1,17 @@
+---
+layout: default
+---
+
+<div class="home-grid">
+  {{ content }}
+
+  <div class="h-profile">
+    {% include sidebar-profile.html %}
+  </div>
+
+  {% if site.data.news.size > 0 %}
+  <section class="h-news">
+    {% include sidebar-news.html %}
+  </section>
+  {% endif %}
+</div>

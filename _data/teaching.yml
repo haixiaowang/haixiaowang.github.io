@@ -1,0 +1,31 @@
+# Teaching page: one entry per institution (newest first), each with terms (newest first).
+# A course needs: code, title. Optional: note, url (course page or notes).
+# Mark the term shown under Current teaching on the home page with current: true.
+# An institution with no terms shows "No courses listed yet."
+
+- institution: University of Washington
+  terms:
+    - term: Spring 2027
+      courses:
+        - code: AMATH 351 AB
+          title: Introduction to Differential Equations and Applications
+    - term: Winter 2027
+      current: true
+      courses:
+        - code: AMATH 352 B
+          title: Applied Linear Algebra and Numerical Analysis
+
+- institution: University of Wisconsin-Madison
+  terms:
+    - term: Spring 2026
+      courses:
+        - code: MATH 320
+          title: Linear Algebra and Differential Equations
+          note: Honors section
+        - code: MATH 444
+          title: Graphs and Networks in Data Science
+    - term: Fall 2025
+      courses:
+        - code: MATH 331B
+          title: Introductory Probability
+

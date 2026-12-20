@@ -1,0 +1,14 @@
+{% comment %}News grouped by year: date column, title, and a detail line below (the old Travel page layout). include.limit caps the items shown.{% endcomment %}
+{% assign lim = include.limit | default: 1000 %}
+{% assign prev = "" %}
+{% for article in site.data.news limit: lim %}
+{% assign yr = article.date | split: " " | last %}
+{% if yr != prev %}{% unless forloop.first %}</ul>
+</div>
+{% endunless %}<h3 class="pub-group-title">{{ yr }}</h3>
+<div class="section-card">
+<ul class="travel-list">
+{% assign prev = yr %}{% endif %}<li><span class="travel-date">{{ article.date | remove: yr | remove: "," | strip }}</span><span class="travel-event">{{ article.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}<span class="travel-meta">{{ article.detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></span></li>
+{% if forloop.last %}</ul>
+</div>
+{% endif %}{% endfor %}

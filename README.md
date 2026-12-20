@@ -1,485 +1,630 @@
-# Hai-Xiao Wang's personal website
+# A website template for academics
 
-This website now uses **al-folio v1.2**. See [UPGRADE.md](UPGRADE.md) for the current
-build, deployment, and theme-maintenance instructions. The template documentation
-below is retained for reference.
+<p align="center">
+  <img src="images/screenshots/home-hero.webp" alt="Home page in light and dark mode" width="900">
+</p>
 
-# al-folio
+<p align="center">
+  <strong>A beautiful, production-ready Jekyll website for academics and research groups.</strong><br>
+  Use the template. Fill in your info. Publish.
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/sbryngelson/academic-website-template/actions/workflows/deploy.yml"><img src="https://github.com/sbryngelson/academic-website-template/actions/workflows/deploy.yml/badge.svg" alt="Build and Deploy"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+</p>
 
-[![Preview](readme_preview/al-folio-preview.png)](https://alshedivat.github.io/al-folio/)
+<h3 align="center">
+  <a href="https://sbryngelson.github.io/academic-website-template/">See the live demo &rarr;</a>
+</h3>
 
-**A simple, clean, and responsive [Jekyll](https://jekyllrb.com/) theme for academics.**
+<p align="center">
+  If this template saves you time, please <a href="https://github.com/sbryngelson/academic-website-template/stargazers">star the repo</a>. Stars are how other academics find it.
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick Start</a> &middot;
+  <a href="#features">Features</a> &middot;
+  <a href="#customization">Customization</a> &middot;
+  <a href="#publications">Publications</a> &middot;
+  <a href="#hosting">Hosting</a>
+</p>
+
+### Used by 180+ academics and research groups
+
+<a href="https://i-vesseg.github.io/" target="_blank">★</a>
+<a href="https://bczheng.com/" target="_blank">★</a>
+<a href="https://bazilinskyy.github.io/" target="_blank">★</a>
+<a href="https://www.coreytcallaghan.com/" target="_blank">★</a>
+<a href="https://minseoksong.github.io/" target="_blank">★</a>
+<a href="https://acme-group-cmu.github.io/" target="_blank">★</a>
+<a href="https://adisun94.github.io/" target="_blank">★</a>
+<a href="https://comp-physics.group" target="_blank">★</a>
+<a href="https://spike.doc.ic.ac.uk/" target="_blank">★</a>
+<a href="https://mashadab.github.io/" target="_blank">★</a>
+<a href="https://home.iitk.ac.in/~lalit/" target="_blank">★</a>
+<a href="https://ethan-pickering.github.io/" target="_blank">★</a>
+<a href="https://pedro-dm-gomes.github.io/" target="_blank">★</a>
+<a href="https://3tbk.github.io/3tbk/" target="_blank">★</a>
+<a href="https://felipesua.github.io/" target="_blank">★</a>
+<a href="https://shivvrat.github.io/" target="_blank">★</a>
+<a href="https://ritamraha.github.io/" target="_blank">★</a>
+<a href="https://matsesseldeurs.github.io/" target="_blank">★</a>
+<a href="https://michelleblom.github.io/" target="_blank">★</a>
+<a href="https://sahatulika15.github.io" target="_blank">★</a>
+<a href="https://mzhanglab.github.io" target="_blank">★</a>
+<a href="https://soar-lab.github.io" target="_blank">★</a>
+<a href="https://azharghafoor.github.io/" target="_blank">★</a>
+<a href="https://hyunwoo.info/" target="_blank">★</a>
+<a href="https://computervision0.github.io/" target="_blank">★</a>
+<a href="https://vaibhavb007.github.io/" target="_blank">★</a>
+<a href="https://gabry993.github.io/" target="_blank">★</a>
+<a href="https://shantnuu.github.io/" target="_blank">★</a>
+<a href="https://efstathia-soufleri.github.io/" target="_blank">★</a>
+<a href="https://zchoffin.github.io/" target="_blank">★</a>
+<a href="https://albertgassol1.github.io/" target="_blank">★</a>
+<a href="https://seanpark05.github.io/" target="_blank">★</a>
+<a href="https://miki998.github.io/" target="_blank">★</a>
+<a href="https://wilfonba.github.io/" target="_blank">★</a>
+<a href="https://mvmacfarlane.github.io/" target="_blank">★</a>
+<a href="https://saharnaz.org/" target="_blank">★</a>
+<a href="https://www.isnicholas.com/" target="_blank">★</a>
+<a href="https://zhiyu7.github.io/" target="_blank">★</a>
+<a href="https://awen-li.github.io/" target="_blank">★</a>
+<a href="https://yukiiwong.github.io/" target="_blank">★</a>
+<a href="https://joeyleehk.github.io/" target="_blank">★</a>
+<a href="https://fabayocbocjr.github.io/" target="_blank">★</a>
+<a href="https://adityanandy.github.io/" target="_blank">★</a>
+<a href="https://jlastro.github.io/" target="_blank">★</a>
+<a href="https://xia-hu.github.io/" target="_blank">★</a>
+<a href="https://p-bajpai.github.io/" target="_blank">★</a>
+<a href="https://AdityaSinghDevs.github.io/" target="_blank">★</a>
+<a href="https://aipsita.github.io/" target="_blank">★</a>
+<a href="https://anedelin.github.io/" target="_blank">★</a>
+<a href="https://avibagchi.github.io/" target="_blank">★</a>
+<a href="https://binbin-xie.github.io/" target="_blank">★</a>
+<a href="https://BiomedLabUGgt.github.io/" target="_blank">★</a>
+<a href="https://emilyvansyoc.github.io/" target="_blank">★</a>
+<a href="https://Erd-ling.github.io/" target="_blank">★</a>
+<a href="https://estimation-control-learning-laboratory.github.io/" target="_blank">★</a>
+<a href="https://EthanJ666.github.io/" target="_blank">★</a>
+<a href="https://f-farhan.github.io/" target="_blank">★</a>
+<a href="https://gcg-helsinki.github.io/" target="_blank">★</a>
+<a href="https://Grupo-MATE.github.io/" target="_blank">★</a>
+<a href="https://guancai.github.io/" target="_blank">★</a>
+<a href="https://haochey.github.io/" target="_blank">★</a>
+<a href="https://hrositi.github.io/" target="_blank">★</a>
+<a href="https://Khris-VI.github.io/" target="_blank">★</a>
+<a href="https://KieuTruong.github.io/" target="_blank">★</a>
+<a href="https://kwakkyoleen.github.io/" target="_blank">★</a>
+<a href="https://martinezach.github.io/" target="_blank">★</a>
+<a href="https://msstate-athena.github.io/" target="_blank">★</a>
+<a href="https://mvanwyngarden.github.io/" target="_blank">★</a>
+<a href="https://Naeele.github.io/" target="_blank">★</a>
+<a href="https://NickJi98.github.io/" target="_blank">★</a>
+<a href="https://qianhuimen.github.io/" target="_blank">★</a>
+<a href="https://saorisakaue.github.io/" target="_blank">★</a>
+<a href="https://victorolaiya.github.io/" target="_blank">★</a>
+<a href="https://wjin4.github.io/" target="_blank">★</a>
+<a href="https://yasserfarouk.github.io/" target="_blank">★</a>
+<a href="https://yuminglab.github.io/" target="_blank">★</a>
+<a href="https://zeyuD.github.io/" target="_blank">★</a>
+<a href="https://nderus.github.io" target="_blank">★</a>
+<a href="https://1781950192.github.io/zjgsu.lch/" target="_blank">★</a>
+<a href="https://9laurence.github.io/" target="_blank">★</a>
+<a href="https://abhilekhborah.github.io/abhilekhborah123.github.io/" target="_blank">★</a>
+<a href="https://AGB-Shargh.github.io/" target="_blank">★</a>
+<a href="https://aidanrm.com/" target="_blank">★</a>
+<a href="https://albertopadovan.github.io/apgroup/" target="_blank">★</a>
+<a href="https://ali-ayati.com/" target="_blank">★</a>
+<a href="https://AliciaNegre.github.io/" target="_blank">★</a>
+<a href="https://Amanita19.github.io/" target="_blank">★</a>
+<a href="https://aniksh.github.io/" target="_blank">★</a>
+<a href="https://AyahHelal.github.io/" target="_blank">★</a>
+<a href="https://b-mahato.github.io/" target="_blank">★</a>
+<a href="https://bcolmey.github.io/" target="_blank">★</a>
+<a href="https://braden-kennedy.github.io/bkennedyportfolio/" target="_blank">★</a>
+<a href="https://bwangair.github.io/" target="_blank">★</a>
+<a href="https://C-3PE.github.io/" target="_blank">★</a>
+<a href="https://carmenreal.github.io/" target="_blank">★</a>
+<a href="https://chlookaburra.github.io/" target="_blank">★</a>
+<a href="https://chris-hzc.github.io/" target="_blank">★</a>
+<a href="https://chz05.github.io/" target="_blank">★</a>
+<a href="https://DanielEWeeks.github.io/Daniel_E_Weeks/" target="_blank">★</a>
+<a href="https://www.danieljvickers.com/" target="_blank">★</a>
+<a href="https://deepaktatachar.github.io/" target="_blank">★</a>
+<a href="https://DGonzalezPicos.github.io/" target="_blank">★</a>
+<a href="https://dmebr.com/" target="_blank">★</a>
+<a href="https://DominikSlomma.github.io/" target="_blank">★</a>
+<a href="https://ecsicl.github.io/" target="_blank">★</a>
+<a href="https://egl49.github.io/" target="_blank">★</a>
+<a href="https://eletoo.github.io/" target="_blank">★</a>
+<a href="https://ericmanley.github.io/" target="_blank">★</a>
+<a href="https://Fanerst.github.io/" target="_blank">★</a>
+<a href="https://www.fintanhealy.co.uk/" target="_blank">★</a>
+<a href="https://flampouris.com/" target="_blank">★</a>
+<a href="https://gabriel-correa.com/" target="_blank">★</a>
+<a href="https://Gaby-253.github.io/" target="_blank">★</a>
+<a href="https://HaiboLi99.github.io/" target="_blank">★</a>
+<a href="https://HC-teemo.github.io/grapheco.github.io/" target="_blank">★</a>
+<a href="https://hcfun.github.io/" target="_blank">★</a>
+<a href="https://hikari-NYU.github.io/" target="_blank">★</a>
+<a href="https://hildaadwubiosei.github.io/hildaosei/" target="_blank">★</a>
+<a href="https://IlianaXn.github.io/" target="_blank">★</a>
+<a href="https://jadededaj.github.io/" target="_blank">★</a>
+<a href="https://jessestraat.github.io/" target="_blank">★</a>
+<a href="https://jiaenwu.github.io/jiaenwu/" target="_blank">★</a>
+<a href="https://JialiangTang.github.io/homepage/" target="_blank">★</a>
+<a href="https://Jill0099.github.io/" target="_blank">★</a>
+<a href="https://JohanSGV.github.io/" target="_blank">★</a>
+<a href="https://juang.id/" target="_blank">★</a>
+<a href="https://julianklix.github.io/" target="_blank">★</a>
+<a href="https://Julien-Co.github.io/" target="_blank">★</a>
+<a href="https://JWM-CU.github.io/mmc3/" target="_blank">★</a>
+<a href="https://kacf24.github.io/" target="_blank">★</a>
+<a href="https://kalfton.github.io/" target="_blank">★</a>
+<a href="https://Kilomaroon.github.io/" target="_blank">★</a>
+<a href="https://LHCb-Cincinnati.github.io/" target="_blank">★</a>
+<a href="https://lorenzoghiro.com/" target="_blank">★</a>
+<a href="https://Lspor.github.io/Lauren_Spor/" target="_blank">★</a>
+<a href="https://lucasSaavedra123.github.io/" target="_blank">★</a>
+<a href="https://lukasztychoniec.github.io/" target="_blank">★</a>
+<a href="https://majinwakeup.github.io/" target="_blank">★</a>
+<a href="https://margaretmurakami.github.io/" target="_blank">★</a>
+<a href="https://MaxDYF.github.io/" target="_blank">★</a>
+<a href="https://mekhiito.github.io/" target="_blank">★</a>
+<a href="https://mgoldberg10.github.io/" target="_blank">★</a>
+<a href="https://MosesStewart.github.io/" target="_blank">★</a>
+<a href="https://mxyao.github.io/" target="_blank">★</a>
+<a href="https://NaokiItsui.github.io/" target="_blank">★</a>
+<a href="https://nelsonr.dev/" target="_blank">★</a>
+<a href="https://owenarden.github.io/home/" target="_blank">★</a>
+<a href="https://pinakisar.github.io/" target="_blank">★</a>
+<a href="https://pponzio.github.io/" target="_blank">★</a>
+<a href="https://www.quant-minds.com/" target="_blank">★</a>
+<a href="https://Qxjyqzw.github.io/" target="_blank">★</a>
+<a href="https://rajmadan96.github.io/website/" target="_blank">★</a>
+<a href="https://rgrinnovatellc.github.io/" target="_blank">★</a>
+<a href="https://richardhchen.com/" target="_blank">★</a>
+<a href="https://riqx-code.github.io/rithi/" target="_blank">★</a>
+<a href="https://riveralab.org/" target="_blank">★</a>
+<a href="https://robotcodelab.com/" target="_blank">★</a>
+<a href="https://rosalab.github.io/" target="_blank">★</a>
+<a href="https://s-shailja.github.io/website/" target="_blank">★</a>
+<a href="https://saauan.github.io/" target="_blank">★</a>
+<a href="https://Saif2098.github.io/" target="_blank">★</a>
+<a href="https://SarveshVGharat.github.io/" target="_blank">★</a>
+<a href="https://sliao7.github.io/home/" target="_blank">★</a>
+<a href="https://sms-lab.github.io/" target="_blank">★</a>
+<a href="https://snapcoalition.org/" target="_blank">★</a>
+<a href="https://speciation-genomics.github.io/" target="_blank">★</a>
+<a href="https://stephanbickel.com/" target="_blank">★</a>
+<a href="https://suruoxin.github.io/" target="_blank">★</a>
+<a href="https://sxswz213.github.io/" target="_blank">★</a>
+<a href="https://t3humphries.github.io/" target="_blank">★</a>
+<a href="https://tadeuszrudek.github.io/" target="_blank">★</a>
+<a href="https://Takumi-Kijima.github.io/" target="_blank">★</a>
+<a href="https://tic173.github.io/TianyiChu/" target="_blank">★</a>
+<a href="https://umbertomuratori.github.io/" target="_blank">★</a>
+<a href="https://USTC-Xu-Group.github.io/" target="_blank">★</a>
+<a href="https://vinkoyang.github.io/VinkoYang/" target="_blank">★</a>
+<a href="https://voilalab.github.io/" target="_blank">★</a>
+<a href="https://wakandaai.github.io/" target="_blank">★</a>
+<a href="https://WenbinLuomath.github.io/wenbinluo/" target="_blank">★</a>
+<a href="https://xietian1.github.io/snms-lab-web/" target="_blank">★</a>
+<a href="https://xiuquan0418.github.io/" target="_blank">★</a>
+<a href="https://xuguangning1218.github.io/" target="_blank">★</a>
+<a href="https://xzzhouxi.github.io/xzzhouxi.github.com/" target="_blank">★</a>
+<a href="https://YongPeng25.github.io/WaveLens/" target="_blank">★</a>
+<a href="https://YueGroup.github.io/" target="_blank">★</a>
+<a href="https://zcy26.github.io/" target="_blank">★</a>
+
+Each star is a live site built from this template. The list is re-checked now and then; sites that go offline or move to another template are removed.
+
+__Using this template? Share your site and I'll add it here, and consider starring the repo so others can find it.__
 
 ---
-
-[![deploy](https://github.com/alshedivat/al-folio/actions/workflows/deploy.yml/badge.svg)](https://github.com/alshedivat/al-folio/actions/workflows/deploy.yml)
-[![Maintainers](https://img.shields.io/badge/maintainers-4-success.svg)](#maintainers)
-[![GitHub contributors](https://img.shields.io/github/contributors/alshedivat/al-folio.svg)](https://github.com/alshedivat/al-folio/graphs/contributors/)
-[![Docker Image Version](https://img.shields.io/docker/v/amirpourmand/al-folio?sort=semver&label=docker%20image&color=blueviolet)](https://hub.docker.com/r/amirpourmand/al-folio)
-[![Docker Image Size](https://img.shields.io/docker/image-size/amirpourmand/al-folio?sort=date&label=docker%20image%20size&color=blueviolet)](https://hub.docker.com/r/amirpourmand/al-folio)
-[![Docker Pulls](https://img.shields.io/docker/pulls/amirpourmand/al-folio?color=blueviolet)](https://hub.docker.com/r/amirpourmand/al-folio)
-
-[![GitHub release](https://img.shields.io/github/v/release/alshedivat/al-folio)](https://github.com/alshedivat/al-folio/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/alshedivat/al-folio?color=blue)](https://github.com/alshedivat/al-folio/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/alshedivat/al-folio)](https://github.com/alshedivat/al-folio)
-[![GitHub forks](https://img.shields.io/github/forks/alshedivat/al-folio)](https://github.com/alshedivat/al-folio/fork)
-
-</div>
-
-## User community
-
-The vibrant community of **al-folio** users is growing!
-Academics around the world use this theme for their homepages, blogs, lab pages, as well as webpages for courses, workshops, conferences, meetups, and more.
-Check out the community webpages below.
-Feel free to add your own page(s) by sending a PR.
-
-<table>
-<tr>
-<td>Academics</td>
-<td>
-<a href="https://martinbulla.github.io" target="_blank">★</a>
-<a href="https://maruan.alshedivat.com" target="_blank">★</a>
-<a href="https://www.cs.columbia.edu/~chen1ru/" target="_blank">★</a>
-<a href="https://maithraraghu.com" target="_blank">★</a>
-<a href="https://platanios.org" target="_blank">★</a>
-<a href="https://otiliastr.github.io" target="_blank">★</a>
-<a href="https://www.maths.dur.ac.uk/~sxwc62/" target="_blank">★</a>
-<a href="https://jessachandler.com/" target="_blank">★</a>
-<a href="https://mayankm96.github.io/" target="_blank">★</a>
-<a href="https://markdean.info/" target="_blank">★</a>
-<a href="https://kakodkar.github.io/" target="_blank">★</a>
-<a href="https://sahirbhatnagar.com/" target="_blank">★</a>
-<a href="https://spd.gr/" target="_blank">★</a>
-<a href="https://jay-sarkar.github.io/" target="_blank">★</a>
-<a href="https://aborowska.github.io/" target="_blank">★</a>
-<a href="https://aditisgh.github.io/" target="_blank">★</a>
-<a href="https://alexhaydock.co.uk/" target="_blank">★</a>
-<a href="https://alixkeener.net/" target="_blank">★</a>
-<a href="https://andreea7b.github.io/" target="_blank">★</a>
-<a href="https://rishabhjoshi.github.io/" target="_blank">★</a>
-<a href="https://sheelabhadra.github.io/" target="_blank">★</a>
-<a href="https://giograno.me/" target="_blank">★</a>
-<a href="https://immsrini.github.io/" target="_blank">★</a>
-<a href="https://apooladian.github.io/" target="_blank">★</a>
-<a href="https://chinmoy-dutta.github.io/" target="_blank">★</a>
-<a href="https://liamcli.com/" target="_blank">★</a>
-<a href="https://yoonholee.com/" target="_blank">★</a>
-<a href="https://zrqiao.github.io/" target="_blank">★</a>
-<a href="https://abstractgeek.github.io/" target="_blank">★</a>
-<a href="https://www.compphys.de/" target="_blank">★</a>
-<a href="https://julianstreyczek.github.io" target="_blank">★</a>
-<a href="https://sdaza.com" target="_blank">★</a>
-<a href="https://niweera.gq" target="_blank">★</a>
-<a href="https://www.alihkw.com" target="_blank">★</a>
-<a href="https://amirpourmand.ir" target="_blank">★</a>
-<a href="https://scottleechua.github.io" target="_blank">★</a>
-<a href="https://sk1y101.github.io" target="_blank">★</a>
-<a href="https://yyang768osu.github.io" target="_blank">★</a>
-<a href="https://veedata.github.io" target="_blank">★</a>
-<a href="https://K-Wu.github.io" target="_blank">★</a>
-<a href="https://amalawilson.com" target="_blank">★</a>
-<a href="https://tirtharajdash.github.io" target="_blank">★</a>
-<a href="https://carolinacarreira.github.io" target="_blank">★</a>
-<a href="https://manandey.github.io" target="_blank">★</a>
-<a href="https://johanneshoerner.github.io" target="_blank">★</a>
-<a href="https://ioannismavromatis.com" target="_blank">★</a>
-<a href="https://taidnguyen.github.io" target="_blank">★</a>
-<a href="https://lbugnon.github.io" target="_blank">★</a>
-<a href="https://joahannes.github.io" target="_blank">★</a>
-<a href="https://dominikstrb.github.io" target="_blank">★</a>
-<a href="https://tylerbarna.com" target="_blank">★</a>
-<a href="https://daviddmc.github.io/" target="_blank">★</a>
-<a href="https://andreaskuster.ch/" target="_blank">★</a>
-<a href="https://ellisbrown.github.io/" target="_blank">★</a>
-<a href="https://noman-bashir.github.io/" target="_blank">★</a>
-<a href="https://djherron.github.io/" target="_blank">★</a>
-<a href="https://rodosingh.github.io/" target="_blank">★</a>
-<a href="https://vdivakar.github.io/" target="_blank">★</a>
-<a href="https://george-gca.github.io/" target="_blank">★</a>
-<a href="https://bashirkazimi.github.io/" target="_blank">★</a>
-<a href="https://dohaison.github.io/" target="_blank">★</a>
-<a href="https://raphaaal.github.io/" target="_blank">★</a>
-<a href="https://varuniyer.info/" target="_blank">★</a>
-<a href="https://yukimasano.github.io/" target="_blank">★</a>
-<a href="https://hashe037.github.io/" target="_blank">★</a>
-<a href="https://wang-boyu.github.io/" target="_blank">★</a>
-<a href="https://qingqingchen.info" target="_blank">★</a>
-<a href="https://bajinsheng.github.io/" target="_blank">★</a>
-<a href="https://www.silviofanzon.com/" target="_blank">★</a>
-<a href="https://kaikaiyao.github.io/" target="_blank">★</a>
-<a href="https://alchemz.github.io/" target="_blank">★</a>
-<a href="https://samadamday.com/" target="_blank">★</a>
-<a href="https://fanpu.io/" target="_blank">★</a>
-<a href="https://abigalekim.github.io/" target="_blank">★</a>
-<a href="https://lucasresck.github.io/" target="_blank">★</a>
-<a href="https://users.wpi.edu/~lfichera/" target="_blank">★</a>
-<a href="https://anmspro.github.io/" target="_blank">★</a>
-<a href="https://berlyne.net/" target="_blank">★</a>
-<a href="https://filippomazzoli.github.io/" target="_blank">★</a>
-<a href="https://www.escontrela.me/" target="_blank">★</a>
-<a href="https://raffaem.github.io/" target="_blank">★</a>
-<a href="https://cbueth.de/" target="_blank">★</a>
-<a href="https://kyleaoman.github.io/" target="_blank">★</a>
-<a href="https://decwest.github.io/" target="_blank">★</a>
-<a href="https://www.jedburkat.com" target="_blank">★</a>
-<a href="https://hrzhang.me" target="_blank">★</a>
-<a href="https://kudhru.github.io/" target="_blank">★</a>
-<a href="https://mbarbetti.github.io/" target="_blank">★</a>
-<a href="https://www.zhivotenko.com/" target="_blank">★</a>
-<a href="https://giordanodaloisio.github.io/" target="_blank">★</a>
-<a href="https://aadityaura.github.io/" target="_blank">★</a>
-<a href="https://abhinav-mehta.github.io/" target="_blank">★</a>
-<a href="https://shubhashisroydipta.com/" target="_blank">★</a>
-<a href="https://astanziola.github.io" target="_blank">★</a>
-<a href="https://tinkerer.in" target="_blank">★</a>
-<a href="https://sam-bieberich.github.io/" target="_blank">★</a>
-<a href="https://afraniomelo.github.io/en/" target="_blank">★</a>
-<a href="https://jonaruthardt.github.io" target="_blank">★</a>
-<a href="https://www.zla.app/" target="_blank">★</a>
-<a href="https://stavros.github.io" target="_blank">★</a>
-<a href="https://ericslyman.com" target="_blank">★</a>
-<a href="https://ztjona.github.io/" target="_blank">★</a>
-<a href="https://chrischoi314.github.io" target="_blank">★</a>
-<a href="https://riccobelli.faculty.polimi.it" target="_blank">★</a>
-<a href="https://kishanved.tech/" target="_blank">★</a>
-<a href="https://abhilesh.github.io/" target="_blank">★</a>
-<a href="https://jackjburnett.github.io/" target="_blank">★</a>
-<a href="https://physics-morris.github.io/" target="_blank">★</a>
-<a href="https://sraf.ir" target="_blank">★</a>
-<a href="https://acad.garywei.dev/" target="_blank">★</a>
-<a href="https://tonideleo.github.io/" target="_blank">★</a>
-<a href="https://alonkellner.com/" target="_blank">★</a>
-<a href="https://berylbir.github.io/" target="_blank">★</a>
-<a href="https://thefermi0n.github.io/" target="_blank">★</a>
-<a href="https://mingsun-kaust.github.io/" target="_blank">★</a>
-<a href="https://hdocmsu.github.io/" target="_blank">★</a>
-<a href="https://trandangtrungduc.github.io/" target="_blank">★</a>
-<a href="https://kinghowler.github.io/" target="_blank">★</a>
-<a href="https://anurye.github.io/" target="_blank">★</a>
-<a href="https://charlie-xiao.github.io/" target="_blank">★</a>
-<a href="https://giuseppeperelli.github.io/" target="_blank">★</a>
-<a href="https://shlee-lab.github.io/" target="_blank">★</a>
-<a href="https://devos50.github.io/" target="_blank">★</a>
-<a href="https://kocikowski.com/" target="_blank">★</a>
-<a href="https://vmooers.github.io/" target="_blank">★</a>
-</td>
-</tr>
-<tr>
-<td>Labs</td>
-<td>
-<a href="https://www.haylab.caltech.edu/" target="_blank">★</a>
-<a href="https://sjkimlab.github.io/" target="_blank">★</a>
-<a href="https://systemconsultantgroup.github.io/scg-folio/" target="_blank">★</a>
-<a href="https://decisionlab.ucsf.edu/" target="_blank">★</a>
-<a href="https://programming-group.com/" target="_blank">★</a>
-<a href="https://sailing-lab.github.io/" target="_blank">★</a>
-<a href="https://inbt.jhu.edu/epidiagnostics/" target="_blank">★</a>
-<a href="https://www.nuesl.org/" target="_blank">★</a>
-<a href="https://big-culture.github.io/" target="_blank">★</a>
-</td>
-</tr>
-<tr>
-<td>Courses</td>
-<td>
-CMU PGM (<a href="https://sailinglab.github.io/pgm-spring-2019/" target="_blank">S-19</a>) <br>
-CMU DeepRL (<a href="https://cmudeeprl.github.io/403_website/" target="_blank">S-21</a>, <a href="https://cmudeeprl.github.io/703website_f21/" target="_blank">F-21</a>, <a href="https://cmudeeprl.github.io/403website_s22/" target="_blank">S-22</a>, <a href="https://cmudeeprl.github.io/703website_f22/" target="_blank">F-22</a>, <a href="https://cmudeeprl.github.io/403website_s23/" target="_blank">S-23</a>, <a href="https://cmudeeprl.github.io/703website_f23/" target="_blank">F-23</a>) <br>
-CMU MMML (<a href="https://cmu-multicomp-lab.github.io/mmml-course/fall2020/" target="_blank">F-20</a>, <a href="https://cmu-multicomp-lab.github.io/mmml-course/fall2022/" target="_blank">F-22</a>) <br>
-CMU AMMML (<a href="https://cmu-multicomp-lab.github.io/adv-mmml-course/spring2022/" target="_blank">S-22</a>, <a href="https://cmu-multicomp-lab.github.io/adv-mmml-course/spring2023/" target="_blank">S-23</a>) <br>
-CMU ASI (<a href="https://cmu-multicomp-lab.github.io/asi-course/spring2023/" target="_blank">S-23</a>) <br>
-CMU Distributed Systems (<a href="https://andrew.cmu.edu/course/15-440/" target="_blank">S-24</a>)
-</td>
-</tr>
-<tr>
-<td>Conferences & workshops</td>
-<td>
-ICLR Blog Post Track (<a href="https://iclr-blogposts.github.io/2023/" target="_blank">2023</a>, <a href="https://iclr-blogposts.github.io/2024/about" target="_blank">2024</a>) <br>
-ML Retrospectives (NeurIPS: <a href="https://ml-retrospectives.github.io/neurips2019/" target="_blank">2019</a>, <a href="https://ml-retrospectives.github.io/neurips2020/" target="_blank">2020</a>; ICML: <a href="https://ml-retrospectives.github.io/icml2020/" target="_blank">2020</a>) <br>
-HAMLETS (NeurIPS: <a href="https://hamlets-workshop.github.io/" target="_blank">2020</a>) <br>
-ICBINB (NeurIPS: <a href="https://i-cant-believe-its-not-better.github.io/" target="_blank">2020</a>, <a href="https://i-cant-believe-its-not-better.github.io/neurips2021/" target="_blank">2021</a>) <br>
-Neural Compression (ICLR: <a href="https://neuralcompression.github.io/" target="_blank">2021</a>) <br>
-Score Based Methods (NeurIPS: <a href="https://score-based-methods-workshop.github.io/" target="_blank">2022</a>)<br>
-Images2Symbols (CogSci: <a href="https://images2symbols.github.io/" target="_blank"> 2022</a>) <br>
-Medical Robotics Junior Faculty Forum (ISMR: <a href="https://junior-forum-ismr.github.io/" target="_blank"> 2023</a>)<br>
-Beyond Vision: Physics meets AI (ICIAP: <a href="https://physicsmeetsai.github.io/beyond-vision/" target="_blank">2023</a>) <br>
-Workshop on Diffusion Models (NeurIPS: <a href="https://diffusionworkshop.github.io/" target="_blank">2023</a>) <br>
-Workshop on Structured Probabilistic Inference & Generative Modeling (ICML: <a href="https://spigmworkshop.github.io/" target="_blank">2023</a>, <a href="https://spigmworkshop2024.github.io/" target="_blank">2024</a>)
-</td>
-</tr>
-</table>
-
-## Lighthouse PageSpeed Insights
-
-### Desktop
-
-[![Google Lighthouse PageSpeed Insights](lighthouse_results/desktop/pagespeed.svg)](https://htmlpreview.github.io/?https://github.com/alshedivat/al-folio/blob/main/lighthouse_results/desktop/alshedivat_github_io_al_folio_.html)
-
-Run the test yourself: [Google Lighthouse PageSpeed Insights](https://pagespeed.web.dev/report?url=https%3A%2F%2Falshedivat.github.io%2Fal-folio%2F&form_factor=desktop)
-
-### Mobile
-
-[![Google Lighthouse PageSpeed Insights](lighthouse_results/mobile/pagespeed.svg)](https://htmlpreview.github.io/?https://github.com/alshedivat/al-folio/blob/main/lighthouse_results/mobile/alshedivat_github_io_al_folio_.html)
-
-Run the test yourself: [Google Lighthouse PageSpeed Insights](https://pagespeed.web.dev/report?url=https%3A%2F%2Falshedivat.github.io%2Fal-folio%2F&form_factor=mobile)
-
-## Table Of Contents
-
-- [al-folio](#al-folio)
-  - [User community](#user-community)
-  - [Lighthouse PageSpeed Insights](#lighthouse-pagespeed-insights)
-    - [Desktop](#desktop)
-    - [Mobile](#mobile)
-  - [Table Of Contents](#table-of-contents)
-  - [Getting started](#getting-started)
-  - [Installing and Deploying](#installing-and-deploying)
-  - [Customizing](#customizing)
-  - [Features](#features)
-    - [Light/Dark Mode](#lightdark-mode)
-    - [CV](#cv)
-    - [People](#people)
-    - [Publications](#publications)
-    - [Collections](#collections)
-    - [Layouts](#layouts)
-      - [The iconic style of Distill](#the-iconic-style-of-distill)
-      - [Full support for math \& code](#full-support-for-math--code)
-      - [Photos, Audio, Video and more](#photos-audio-video-and-more)
-    - [Other features](#other-features)
-      - [GitHub's repositories and user stats](#githubs-repositories-and-user-stats)
-      - [Theming](#theming)
-      - [Social media previews](#social-media-previews)
-      - [Atom (RSS-like) Feed](#atom-rss-like-feed)
-      - [Related posts](#related-posts)
-      - [Code quality checks](#code-quality-checks)
-  - [FAQ](#faq)
-  - [Contributing](#contributing)
-    - [Maintainers](#maintainers)
-    - [All Contributors](#all-contributors)
-  - [Star History](#star-history)
-  - [License](#license)
-
-## Getting started
-
-Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarascia.com/make-a-static-website-with-jekyll/). Why Jekyll? Read [Andrej Karpathy's blog post](https://karpathy.github.io/2014/07/01/switching-to-jekyll/)! Why write a blog? Read [Rachel Thomas blog post](https://medium.com/@racheltho/why-you-yes-you-should-blog-7d2544ac1045).
-
-## Installing and Deploying
-
-For installation and deployment details please refer to [INSTALL.md](INSTALL.md).
-
-## Customizing
-
-For customization details please refer to [CUSTOMIZE.md](CUSTOMIZE.md).
 
 ## Features
 
-### Light/Dark Mode
+### Design
+- **Source Serif 4 + DM Sans** typography — elegant serif headings paired with a clean geometric sans body, self-hosted (no Google Fonts requests)
+- **Warm parchment palette** with subtle noise texture for depth, not flat generic whites
+- **Dark mode** — toggle in navbar, auto-detects system preference, persists across visits
+- **Frosted glass navbar** with backdrop blur, active page indicator, and scroll shadow
+- **Dynamic favicon** — SVG generated from your initials + accent color; ICO and Apple touch icon rasterized from it at deploy time
+- **Responsive** — CSS Grid layouts that adapt from desktop to tablet to mobile
+- **Print stylesheet** — printing or saving a page as PDF gives white paper, no navigation, and references with their DOI/arXiv URLs spelled out
 
-This template has a built-in light/dark mode. It detects the user preferred color scheme and automatically switches to it. You can also manually switch between light and dark mode by clicking on the sun/moon icon in the top right corner of the page.
-
-<p align="center">
-<img src="readme_preview/light.png" width=400>
-<img src="readme_preview/dark.png" width=400>
-</p>
-
----
-
-### CV
-
-There are currently 2 different ways of generating the CV page content. The first one is by using a json file located in [assets/json/resume.json](assets/json/resume.json). It is a [known standard](https://jsonresume.org/) for creating a CV programmatically. The second one, currently used as a fallback when the json file is not found, is by using a yml file located in [\_data/cv.yml](_data/cv.yml). This was the original way of creating the CV page content and since it is more human readable than a json file we decided to keep it as an option.
-
-What this means is, if there is no resume data defined in [\_config.yml](_config.yml) and loaded via a json file, it will load the contents of [\_data/cv.yml](_data/cv.yml) as fallback.
-
-[![CV Preview](readme_preview/cv.png)](https://alshedivat.github.io/al-folio/cv/)
-
----
-
-### People
-
-You can create a people page if you want to feature more than one person. Each person can have its own short bio, profile picture, and you can also set if every person will appear at the same or opposite sides.
-
-[![People Preview](readme_preview/people.png)](https://alshedivat.github.io/al-folio/people/)
-
----
+### Interactions
+- **Site-wide search** — press `Cmd+K` (or `Ctrl+K`) to instantly search all pages
+- **Copy BibTeX** — hover any bibtex block to reveal a one-click copy button
+- **Animated link underlines** — smooth gradient underlines that grow on hover
+- **Card hover effects** — lift + shadow on team cards, research cards, and profile photo
+- **Image zoom** — subtle scale on hover for team photos, research thumbnails, and the banner
+- **Back-to-top button** — appears on scroll, smooth scrolls up
+- **Smooth expand/collapse** — CSS transitions on publication abstracts and BibTeX entries
 
 ### Publications
+- **Auto-generated from BibTeX** via Jekyll Scholar — just edit `assets/ref.bib`
+- **Search bar** — filter publications by title, author, or year
+- **Year badges** — small accent-colored pills for quick scanning
+- **Pill buttons** — PDF, DOI, arXiv, Link, Code, Slides, Video, Poster, Data, BIB, Abstract, all driven by BibTeX fields
+- **Selected publications** on the home page — add `selected={true}` to an entry
 
-Your publications' page is generated automatically from your BibTex bibliography. Simply edit [\_bibliography/papers.bib](_bibliography/papers.bib). You can also add new `*.bib` files and customize the look of your publications however you like by editing [\_pages/publications.md](_pages/publications.md). By default, the publications will be sorted by year and the most recent will be displayed first. You can change this behavior and more in the `Jekyll Scholar` section in [\_config.yml](_config.yml) file.
+### For New Users
+- **Interactive setup script** — `./setup.sh` fills in your name, title, and institution; `./setup.sh --clean` also strips the demo content
+- **Talks, teaching, and software as data** — edit a YAML list, not HTML
+- **5-step `_config.yml`** — numbered sections with inline comments guide you through setup
+- **Well-commented data files** — every field in `_data/*.yml` is explained with examples
+- **Analytics, your choice** — Google Analytics, Plausible, Umami, or GoatCounter, each a one-line setting
+- **Smart link handling** — empty links in config are automatically hidden (no broken icons)
 
-You can add extra information to a publication, like a PDF file in the [assets/pdf/](assets/pdf/) directory and add the path to the PDF file in the BibTeX entry with the `pdf` field. Some of the supported fields are: `abstract`, `altmetric`, `arxiv`, `bibtex_show`, `blog`, `code`, `dimensions`, `doi`, `eprint`, `html`, `isbn`, `pdf`, `pmid`, `poster`, `slides`, `supp`, `video`, and `website`.
+### Technical
+- **Modular SASS** — organized into `base/`, `components/`, `layouts/`, `utilities/`
+- **No third-party requests** — fonts and icons are served from your own site; the only external script is MathJax, and only on pages that opt in
+- **Selective Bootstrap 5.3.8 SCSS** — navbar, reboot and utilities only; no Bootstrap JavaScript, no jQuery
+- **Single dependency-free JS file** — dark mode, search, toggles, scroll effects, copy button
+- **Auto-generated sitemap** via `jekyll-sitemap`
+- **Reproducible builds** — `Gemfile.lock` is committed, so your site builds the same way next year
+- **CI on pull requests** — every PR is built and its internal links are checked
+- **Open Graph + Twitter Cards** — links look good when shared on social media
+- **MathJax 4** — add `math: true` to a page or post (or set it site-wide in `_config.yml`)
 
-[![Publications Preview](readme_preview/publications.png)](https://alshedivat.github.io/al-folio/publications/)
+## How it compares
 
----
+The usual alternatives are [academicpages](https://github.com/academicpages/academicpages.github.io), [al-folio](https://github.com/alshedivat/al-folio) and [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes). Measured on each project's demo home page on 2026-10-25 (Lighthouse 12.8, desktop preset):
 
-### Collections
+| | This template | academicpages | al-folio | Minimal Mistakes |
+|---|---:|---:|---:|---:|
+| Page weight | 375 KB | 898 KB | 902 KB | 404 KB |
+| JavaScript | 3 KB | 294 KB | 456 KB | 42 KB |
+| Third-party servers contacted | 0 | 1 | 12 | 1 |
+| Lighthouse accessibility | 100 | 96 | 92 | 100 |
 
-This Jekyll theme implements `collections` to let you break up your work into categories. The theme comes with two default collections: `news` and `projects`. Items from the `news` collection are automatically displayed on the home page. Items from the `projects` collection are displayed on a responsive grid on projects page.
+Minimal Mistakes was measured with its demo's ads and analytics blocked, since they are not part of the theme. Five of al-folio's twelve servers serve the Altmetric and Dimensions badges its demo enables.
 
-[![Projects Preview](readme_preview/projects.png)](https://alshedivat.github.io/al-folio/projects/)
+**Choose this template** if you run a research group (team and alumni pages, news, grants, talks, teaching and software, each from a YAML file), want publications rendered straight from a BibTeX file, or want a site that sends nothing about your visitors to font or script CDNs.
 
-You can easily create your own collections, apps, short stories, courses, or whatever your creative work is. To do this, edit the collections in the [\_config.yml](_config.yml) file, create a corresponding folder, and create a landing page for your collection, similar to `_pages/projects.md`.
+**Choose academicpages** if you prefer one Markdown file per publication and talk (its Python scripts generate them from a TSV or BibTeX file), or want its talk map and portfolio section.
 
----
+**Choose al-folio** if you want a CV page generated from RenderCV or JSON Resume, Jupyter notebooks and Distill-style posts, Altmetric and Dimensions badges, automatic Google Scholar citation counts, or its larger plugin ecosystem.
 
-### Layouts
+**Choose Minimal Mistakes** if you want a general-purpose theme installed as a gem, with skins, many layouts and comment systems. It has no publication list or team page built in.
 
-**al-folio** comes with stylish layouts for pages and blog posts.
+## Screenshots
 
-#### The iconic style of Distill
+| | |
+|:---:|:---:|
+| ![Publications](images/screenshots/publications.webp) | ![Team](images/screenshots/team.webp) |
+| Publications: filter box, year badges, buttons from BibTeX fields | Team page with card grid (dark mode) |
+| ![Search](images/screenshots/search.webp) | |
+| Site-wide search (Cmd+K) | |
 
-The theme allows you to create blog posts in the [distill.pub](https://distill.pub/) style:
+## Quick Start
 
-[![Distill Preview](readme_preview/distill.png)](https://alshedivat.github.io/al-folio/blog/2021/distill/)
+1. Click **[Use this template](https://github.com/sbryngelson/academic-website-template/generate)** and name the new repository `YOUR_USERNAME.github.io`
+   (prefer this over forking: you get a clean history, no upstream baggage, and the option to keep it private)
+2. **Install** Ruby and Bundler ([Jekyll's guide](https://jekyllrb.com/docs/installation/) covers it), then run `bundle install`
+3. **Configure** your site:
+   ```bash
+   ./setup.sh --clean  # remove the demo content and fill in your details, or
+   ./setup.sh          # keep the demo content as examples, or
+   vim _config.yml     # edit Steps 1-5 directly
+   ```
+4. **Add your publications** to `assets/ref.bib`
+5. **Customize** data files in `_data/` (team members, news, awards, etc.)
+6. **Preview** your site:
+   ```bash
+   bundle exec jekyll serve
+   # open http://localhost:4000
+   ```
+7. **Deploy**: push to GitHub, then once, in your repo, set **Settings > Pages > Source** to **GitHub Actions**. Every later push deploys automatically.
 
-For more details on how to create distill-styled posts using `<d-*>` tags, please refer to [the example](https://alshedivat.github.io/al-folio/blog/2021/distill/).
+## Detailed How-To Guide
 
-#### Full support for math & code
+### Step 1: Create Your Repository
 
-**al-folio** supports fast math typesetting through [MathJax](https://www.mathjax.org/) and code syntax highlighting using [GitHub style](https://github.com/jwarby/jekyll-pygments-themes). Also supports [chartjs charts](https://www.chartjs.org/), [mermaid diagrams](https://mermaid-js.github.io/mermaid/#/), and [TikZ figures](https://tikzjax.com/).
+Click **[Use this template](https://github.com/sbryngelson/academic-website-template/generate)** on GitHub and name the new repository `YOUR_USERNAME.github.io`. Then clone it:
 
-<p align="center">
-<a href="https://alshedivat.github.io/al-folio/blog/2015/math/" target="_blank"><img src="readme_preview/math.png" width=400></a>
-<a href="https://alshedivat.github.io/al-folio/blog/2015/code/" target="_blank"><img src="readme_preview/code.png" width=400></a>
-</p>
-
-#### Photos, Audio, Video and more
-
-Photo formatting is made simple using [Bootstrap's grid system](https://getbootstrap.com/docs/4.4/layout/grid/). Easily create beautiful grids within your blog posts and project pages, also with support for [video](https://alshedivat.github.io/al-folio/blog/2023/videos/) and [audio](https://alshedivat.github.io/al-folio/blog/2023/audios/) embeds:
-
-<p align="center">
-  <a href="https://alshedivat.github.io/al-folio/projects/1_project/">
-    <img src="readme_preview/photos-screenshot.png" width="75%">
-  </a>
-</p>
-
----
-
-### Other features
-
-#### GitHub's repositories and user stats
-
-**al-folio** uses [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) and [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) to display GitHub repositories and user stats on the `/repositories/` page.
-
-[![Repositories Preview](readme_preview/repositories.png)](https://alshedivat.github.io/al-folio/repositories/)
-
-Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories to the `/repositories/` page.
-
-You may also use the following codes for displaying this in any other pages.
-
-```html
-<!-- code for GitHub users -->
-{% if site.data.repositories.github_users %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %} {% include repository/repo_user.liquid username=user %} {% endfor %}
-</div>
-{% endif %}
-
-<!-- code for GitHub trophies -->
-{% if site.repo_trophies.enabled %} {% for user in site.data.repositories.github_users %} {% if site.data.repositories.github_users.size > 1 %}
-<h4>{{ user }}</h4>
-{% endif %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-</div>
-{% endfor %} {% endif %}
-
-<!-- code for GitHub repositories -->
-{% if site.data.repositories.github_repos %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %} {% include repository/repo.liquid repository=repo %} {% endfor %}
-</div>
-{% endif %}
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_USERNAME.github.io.git
+cd YOUR_USERNAME.github.io
 ```
 
+
+### Step 2: Install Dependencies
+
+You need Ruby (3.2 or newer; the deploy workflow uses 4.0) and Bundler. See [Jekyll's installation guide](https://jekyllrb.com/docs/installation/).
+
+```bash
+bundle install
+```
+
+### Step 3: Configure Your Identity
+
+Open `_config.yml` and fill in your information. The file is organized into numbered steps:
+
+```yaml
+# STEP 1: Your Identity
+name: "Jane Smith"
+title: "Assistant Professor of Computer Science"
+institution: "Stanford University"
+email: jsmith@stanford.edu
+photo: headshot.jpg   # place your photo in images/
+```
+
+Or run the interactive setup script:
+
+```bash
+./setup.sh          # prompts for name, title, institution, email
+./setup.sh --clean  # same, after removing the demo content
+```
+
+`--clean` asks for confirmation, then empties the data files (keeping their field comments), `assets/ref.bib`, `_posts/`, `papers/`, the demo team and research images, and the Feynman prose in `home.md`, `research.md`, and `team.md`, and points `photo` at a placeholder avatar.
+
+### Step 4: Add Your Links
+
+Still in `_config.yml`, add your academic profiles. Leave blank (or delete) any you don't use:
+
+```yaml
+# STEP 2: Your Links
+links:
+  google_scholar: "https://scholar.google.com/citations?user=YOUR_ID"
+  github: "https://github.com/yourusername"
+  orcid: "https://orcid.org/0000-0000-0000-0000"
+  cv: "papers/cv.pdf"        # place your CV in the papers/ directory
+  twitter: ""                # leave blank to hide
+  linkedin: ""
+```
+
+### Step 5: Add Your Photo
+
+Place your profile photo in the `images/` directory. Update the `photo` field in `_config.yml` to match the filename.
+
+### Step 6: Add Publications
+
+Edit `assets/ref.bib` with your BibTeX entries. The publications page is auto-generated. Example:
+
+```bibtex
+@article{smith2024,
+  author = {Smith, Jane and Doe, John},
+  title = {A Novel Approach to Machine Learning},
+  journal = {Nature},
+  year = {2024},
+  volume = {42},
+  pages = {1--10},
+  doi = {10.1234/example},
+  arxiv = {2401.01234},
+  code = {https://github.com/jsmith/novel-approach},
+  file = {smith2024.pdf},       % place PDF in papers/
+  selected = {true},            % also show on the home page
+  abstract = {We present...}
+}
+```
+
+Every link is a BibTeX field; use the ones you have:
+
+| Field | Button |
+|-------|--------|
+| `file` | PDF (file in `papers/`) |
+| `doi`, `arxiv`, `url` | DOI, arXiv, Link |
+| `code`, `slides`, `video`, `poster`, `data` | Code, Slides, Video, Poster, Data |
+| `abstract` | Abstract (expandable) |
+| `selected = {true}` | Listed under "Selected publications" on the home page |
+
+Your name is bolded automatically in the publication list. Set it in `_config.yml` exactly as it appears in the rendered list (`Last, F. M.`), longest form first:
+
+```yaml
+scholar:
+  last_name: Smith
+  first_name: ["J. A.", "J."]
+```
+
+### Step 7: Add Team Members
+
+Edit `_data/team_members.yml`:
+
+```yaml
+- name: Alice Johnson
+  photo: alice.jpg          # place in images/ or images/team/
+  info: PhD Student, started Fall 2023
+  email: alice@university.edu
+  website: https://alice.dev
+  github: https://github.com/alice
+```
+
+### Step 8: Add News
+
+Edit `_data/news.yml` (newest first):
+
+```yaml
+- date: 15 March, 2024
+  headline: "Our paper on X was accepted to NeurIPS!"
+
+- date: 1 January, 2024
+  headline: "Welcome to new PhD student Alice Johnson"
+```
+
+### Step 9: Customize Pages
+
+Each page in `_pages/` is a Markdown file. Edit the content directly:
+
+- `home.md` — your welcome text and bio (see [Home page building blocks](#home-page-building-blocks))
+- `research.md` — describe your research areas
+- `about.md` — optional sections (grants, awards, sponsors) driven by `_data/`
+- `team.md` — the openings note and administrative contact
+
+Talks, teaching, and software are lists in `_data/` (see below); their pages need no editing.
+
+To remove a page from the navbar, comment it out in `_config.yml`:
+
+```yaml
+nav_pages:
+  - name: about
+  - name: publications
+    label: Papers        # optional: navbar text (URL stays /publications)
+  # - name: talks        # hidden from navbar
+  - name: research
+```
+
+Blog posts live in `_posts/` and are published at `/blog/<year>/<title>/`.
+
+### Step 10: Preview and Deploy
+
+```bash
+# Preview locally
+bundle exec jekyll serve
+# Visit http://localhost:4000
+
+# When ready, push to GitHub
+git add -A
+git commit -m "My academic website"
+git push
+```
+
+A GitHub Actions workflow automatically builds and deploys your site on every push. Make sure to go to **Settings > Pages > Source** in your repo and select **GitHub Actions**.
+
+Your site will be live at `https://YOUR_USERNAME.github.io` within a few minutes.
+
 ---
 
-#### Theming
+## Customization
 
-A variety of beautiful theme colors have been selected for you to choose from. The default is purple, but you can quickly change it by editing the `--global-theme-color` variable in the `_sass/_themes.scss` file. Other color variables are listed there as well. The stock theme color options available can be found at [\_sass/\_variables.scss](_sass/_variables.scss). You can also add your own colors to this file assigning each a name for ease of use across the template.
+### _config.yml
 
----
+The config file is organized into 5 numbered steps:
 
-#### Social media previews
+| Step | Section | What to fill in |
+|------|---------|-----------------|
+| 1 | **Your Identity** | Name, title, institution, email, photo |
+| 2 | **Your Links** | Google Scholar, GitHub, ORCID, Twitter, LinkedIn, CV |
+| 3 | **Site Settings** | Accent color, dark mode, math, analytics (GA4, Plausible, Umami, GoatCounter) |
+| 4 | **Your Pages** | Comment out any pages you don't need |
+| 5 | **Publications** | Your name (for bolding) and Jekyll Scholar options |
 
-**al-folio** supports preview images on social media. To enable this functionality you will need to set `serve_og_meta` to `true` in your [\_config.yml](_config.yml). Once you have done so, all your site's pages will include Open Graph data in the HTML head element.
+### Data Files
 
-You will then need to configure what image to display in your site's social media previews. This can be configured on a per-page basis, by setting the `og_image` page variable. If for an individual page this variable is not set, then the theme will fall back to a site-wide `og_image` variable, configurable in your [\_config.yml](_config.yml). In both the page-specific and site-wide cases, the `og_image` variable needs to hold the URL for the image you wish to display in social media previews.
+| File | Purpose |
+|------|---------|
+| `_data/team_members.yml` | Current students and postdocs |
+| `_data/alumni.yml` | Former lab members |
+| `_data/news.yml` | News items (3 most recent shown on home) |
+| `_data/awards.yml` | Awards and honors |
+| `_data/grants.yml` | Grants and funding |
+| `_data/funders.yml` | Funder logos |
+| `_data/talks.yml` | Invited and contributed talks |
+| `_data/teaching.yml` | Courses |
+| `_data/software.yml` | Software projects |
+| `_data/pi.yml` | Optional: detailed education for About page |
 
----
+Each file has inline comments explaining every field. Entries marked `# EXAMPLE` should be replaced or deleted.
 
-#### Atom (RSS-like) Feed
+### Pages
 
-It generates an Atom (RSS-like) feed of your posts, useful for Atom and RSS readers. The feed is reachable simply by typing after your homepage `/feed.xml`. E.g. assuming your website mountpoint is the main folder, you can type `yourusername.github.io/feed.xml`
+All pages are in `_pages/`. Edit the Markdown content directly. Pages use the `page` layout; blog posts use `post`.
 
----
+### Accent Color & Dark Mode
 
-#### Related posts
+Set `accent_color` in `_config.yml` to change the theme color across the entire site (links, buttons, highlights, favicon). Light and dark mode variants are derived from it automatically. Set `dark_mode: false` to disable dark mode entirely.
 
-By default, there will be a related posts section on the bottom of the blog posts. These are generated by selecting the `max_related` most recent posts that share at least `min_common_tags` tags with the current post. If you do not want to display related posts on a specific post, simply add `related_posts: false` to the front matter of the post. If you want to disable it for all posts, simply set `enabled` to false in the `related_blog_posts` section in [\_config.yml](_config.yml).
+### CSS & JS Customization
 
----
+The site uses modular SASS in `_sass/`:
 
-#### Code quality checks
+```
+_sass/
+  base/          # variables, fonts, typography, icons, reset
+  components/    # card, chips, navbar, buttons, footer, profile, publication, search
+  layouts/       # home grid, team grid, research grid
+  utilities/     # dark mode, animations, print
+```
 
-Currently, we run some checks to ensure that the code quality and generated site are good. The checks are done using GitHub Actions and the following tools:
+For JavaScript, edit `assets/js/site.js` directly. There is no build step.
 
-- [Prettier](https://prettier.io/) - check if the formatting of the code follows the style guide
-- [lychee](https://lychee.cli.rs/) - check for broken links
-- [Axe](https://github.com/dequelabs/axe-core) (need to run manually) - do some accessibility testing
+### Home page building blocks
 
-We decided to keep `Axe` runs manual because fixing the issues are not straightforward and might be hard for people without web development knowledge.
+`home.md` uses three optional blocks you can copy, reorder, or delete:
 
-## FAQ
+```html
+<!-- Research-area chips (link to /research) -->
+<div class="chip-container" markdown="0">
+<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
+</div>
 
-For frequently asked questions, please refer to [FAQ.md](FAQ.md).
+<!-- Callout box: callout-success, callout-warning, or callout-info -->
+<div class="callout callout-success" markdown="0">
+<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
+<p>One or two sentences.</p>
+</div>
 
-## Contributing
+<!-- Banner image with caption; place the image in images/ -->
+<div class="banner-frame" markdown="0">
+<img src="{{ '/images/banner.webp' | relative_url }}" alt="Describe the image" width="1400" height="449" loading="lazy">
+<div class="banner-caption">Caption text</div>
+</div>
+```
 
-Contributions to al-folio are very welcome! Before you get started, please take a look at [the guidelines](CONTRIBUTING.md).
+### Search
 
-If you would like to improve documentation or fix a minor inconsistency or bug, please feel free to send a PR directly to `main`. For more complex issues/bugs or feature requests, please open an issue using the appropriate template.
+Every page and blog post is indexed for the Cmd+K search at build time. Add `search: false` to a page's front matter to leave it out.
 
-### Maintainers
+### Icons
 
-Our most active contributors are welcome to join the maintainers team. If you are interested, please reach out!
+Icons are inline SVG symbols in `_includes/icons.svg` (Simple Icons, Lucide, Bootstrap Icons). Use one with:
 
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tbody>
-    <tr>
-      <td align="center" valign="top" width="14.28%"><a href="http://maruan.alshedivat.com"><img src="https://avatars.githubusercontent.com/u/2126561?v=4" width="100px;" alt=""/><br /><sub><b>Maruan</b></sub></a></td>
-      <td align="center" valign="top" width="14.28%"><a href="http://rohandebsarkar.github.io"><img src="https://avatars.githubusercontent.com/u/50144004?v=4" width="100px;" alt=""/><br /><sub><b>Rohan Deb Sarkar</b></sub></a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://amirpourmand.ir"><img src="https://avatars.githubusercontent.com/u/32064808?v=4" width="100px;" alt=""/><br /><sub><b>Amir Pourmand</b></sub></a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://george-gca.github.io/"><img src="https://avatars.githubusercontent.com/u/31376482?v=4" width="100px;" alt=""/><br /><sub><b>George</b></sub></a></td>
-    </tr>
-  </tbody>
-</table>
+```liquid
+{% include icon.html name="github" %}
+```
 
-<!-- markdownlint-restore -->
-<!-- prettier-ignore-end -->
+To add an icon, paste its path data into a new `<symbol id="icon-NAME" viewBox="...">` in that file.
 
-<!-- ALL-CONTRIBUTORS-LIST:END -->
+### Math
 
-### All Contributors
+MathJax is loaded only where it is needed. Add `math: true` to the front matter of any page or post that contains LaTeX, or set `math: true` in `_config.yml` to load it everywhere.
 
-<a href="https://contrib.rocks">
-  <img src="https://contrib.rocks/image?repo=alshedivat/al-folio&max=500&columns=24" />
-</a>
+## Publications
 
-## Star History
+Publications are generated from `assets/ref.bib` by [Jekyll Scholar](https://github.com/inukshuk/jekyll-scholar); see [Step 6](#step-6-add-publications) for the supported fields and name bolding.
 
-<a href="https://star-history.com/#alshedivat/al-folio&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=alshedivat/al-folio&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=alshedivat/al-folio&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=alshedivat/al-folio&type=Date" />
-  </picture>
-</a>
+## Hosting
+
+### GitHub Pages
+
+Create your repo from this template as `your_username.github.io` and push. A **GitHub Actions workflow** is included (`.github/workflows/deploy.yml`) that automatically builds the site with Jekyll Scholar and deploys to GitHub Pages on every push to `source`.
+
+One-time setup: go to your repo's **Settings > Pages > Source** and select **GitHub Actions** instead of "Deploy from a branch". (GitHub does not let a workflow enable Pages on its own; until you do this, the deploy step will fail with a message saying so.)
+
+### Custom Domain
+
+Purchase a domain, enter it under **Settings > Pages > Custom domain**, and configure DNS; the workflow picks up the new URL automatically. See [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site). (Sites deployed with GitHub Actions configure the domain in Settings, not with a `CNAME` file.)
+
+### Self-Hosting
+
+Set `url` (and `baseurl` if the site lives in a sub-path) in `_config.yml`, build with `JEKYLL_ENV=production bundle exec jekyll build`, and upload `_site/` to your server.
+
+## Troubleshooting
+
+| Symptom | Cause and fix |
+|---|---|
+| The deploy workflow fails at "Configure Pages" | Pages is not enabled for GitHub Actions yet. Settings > Pages > Source > **GitHub Actions** (one time). |
+| Site builds locally but pages 404 on GitHub | Push to the `source` branch; the workflow only deploys from there. Check the Actions tab for the run. |
+| My name is not bold in the publication list | `scholar.first_name` must match the rendered initials exactly, e.g. `["J. A.", "J."]`, longest form first. |
+| `bundle install` fails on macOS | The system Ruby is too old or read-only. Install Ruby 3.2+ with Homebrew, rbenv, or mise, then rerun. |
+| A page is missing from Cmd+K search | Pages need a `title` in their front matter; `search: false` excludes a page on purpose. |
+| Equations do not render | Add `math: true` to that page's front matter, or `math: true` in `_config.yml`. |
+
+## Upgrading
+
+Coming from the previous version? See [UPGRADING.md](UPGRADING.md).
+
+## Alternatives
+
+* [al-folio](https://github.com/alshedivat/al-folio)
+* [academicpages](https://academicpages.github.io/)
+* [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/)
 
 ## License
 
-The theme is available as open source under the terms of the [MIT License](https://github.com/alshedivat/al-folio/blob/main/LICENSE).
-
-Originally, **al-folio** was based on the [\*folio theme](https://github.com/bogoli/-folio) (published by [Lia Bogoev](https://liabogoev.com) and under the MIT license). Since then, it got a full re-write of the styles and many additional cool features.
+MIT

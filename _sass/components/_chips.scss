@@ -1,0 +1,166 @@
+// =============================================================
+// Research area chips + highlight callout boxes
+// =============================================================
+
+// Chips — small tag pills for research areas
+.chip-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 var(--space-6);
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.25rem 0.875rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  background-image: none !important;
+  padding-bottom: 0.25rem;
+
+  &:hover {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+
+  // Muted variant for non-linked chips
+  &.chip-muted {
+    background-color: var(--bg-secondary);
+    color: var(--text-secondary);
+    border-color: var(--border-color);
+
+    &:hover {
+      background-color: var(--border-color);
+      color: var(--text-primary);
+    }
+  }
+}
+
+// Highlight callout — eye-catching announcement box
+.callout {
+  border-left: 4px solid var(--accent);
+  background: linear-gradient(135deg, var(--accent-light), transparent);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  padding: var(--space-6);
+  margin: var(--space-6) 0;
+  position: relative;
+
+  .callout-title {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.0625rem;
+    color: var(--text-primary);
+    margin-top: 0;
+    margin-bottom: var(--space-2);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .callout-icon {
+    color: var(--accent);
+    font-size: 1.125rem;
+  }
+
+  p {
+    margin-bottom: 0;
+    font-size: 0.9375rem;
+  }
+
+  a {
+    font-weight: 600;
+  }
+}
+
+// Variants
+.callout-success {
+  border-left-color: #16a34a;
+  background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), transparent);
+  .callout-icon { color: #16a34a; }
+}
+
+.callout-warning {
+  border-left-color: #d97706;
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.08), transparent);
+  .callout-icon { color: #d97706; }
+}
+
+.callout-info {
+  border-left-color: var(--accent);
+  // default styling
+}
+
+/* By year / By topic toggle on the Research page */
+.pub-view-toggle {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 var(--space-2);
+}
+.pub-group-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+}
+.pub-filter-btn {
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+  &.is-active {
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+}
+.pub-view-btn {
+  cursor: pointer;
+  font: inherit;
+  &.is-active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+}
+
+/* Paper figure beside each entry on the Research page */
+.pub-with-thumb {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+.pub-thumb img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: #fff;
+}
+.selected-pubs .pub-with-thumb { display: block; }
+.selected-pubs .pub-thumb { display: none; }
+@media (max-width: 600px) {
+  .pub-with-thumb { grid-template-columns: 1fr; }
+  .pub-thumb:empty { display: none; }
+  .pub-thumb img { max-width: 260px; }
+}
+
+.pub-abstract p {
+  max-width: none;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: justify;
+  margin: 0 0 var(--space-2);
+}
+
+.pub-notes { margin-top: var(--space-6); }
+.pub-order-note { margin: 0.15rem 0 0; font-size: 0.8rem; color: var(--text-secondary); }
+.pub-order-note[hidden] { display: none; }
+.pub-filters + .pub-list-card { margin-top: var(--space-2); }

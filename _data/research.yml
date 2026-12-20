@@ -1,0 +1,17 @@
+# Research topics on the home page. "topic" must match a topic name on the Research page.
+# "image" is a file in images/publications/; leave it out to show a plain tile.
+- title: Random matrix theory
+  topic: Random Matrix Theory
+  image: Dumitriu2026SingularVectors.png
+  text: Singular values, singular vectors and spectral outliers of sparse random matrices.
+- title: Network data science
+  topic: Network Data Science
+  image: Wang2026RevealingGeometry.png
+  text: Community detection and geometry recovery in random graphs and hypergraphs.
+- title: Majority dynamics
+  topic: Majority Dynamics
+  text: How collective decisions emerge in agent networks when each agent repeatedly adopts the majority opinion of its neighbors.
+- title: Numerical linear algebra
+  topic: Numerical Linear Algebra
+  image: Serret2026Attention.png
+  text: Numerical methods behind the attention mechanism in Transformers.
