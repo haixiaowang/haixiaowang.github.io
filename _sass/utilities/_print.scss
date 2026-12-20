@@ -62,14 +62,6 @@
     transform: none !important;
   }
 
-  // Collapsed BibTeX/abstracts stay hidden; ones the reader opened are printed in full
-  .pub-collapse:not(.show) {
-    display: none;
-  }
-  .pub-collapse.show {
-    max-height: none;
-  }
-
   // Single column
   .site-container {
     max-width: none;
@@ -160,9 +152,8 @@
     word-break: break-all;
   }
 
-  // Pills and badges as plain text
+  // Pills as plain text
   .btn-pill,
-  .year-badge,
   .chip {
     background: none !important;
     color: #000 !important;
@@ -172,8 +163,5 @@
   }
   .pub-actions {
     gap: 0 1.25em;
-  }
-  .year-badge {
-    font-weight: 700;
   }
 }

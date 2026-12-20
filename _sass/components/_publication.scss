@@ -32,24 +32,23 @@
     flex-wrap: wrap;
     gap: var(--space-2);
     margin-top: var(--space-3);
+
+    @media (max-width: 600px) {
+      .btn-pill { padding: 0.375rem var(--space-2); }
+    }
   }
 }
 
-// Year badge — accent pill floated right
-.year-badge {
-  display: inline-block;
-  float: right;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  padding: 0.15rem 0.625rem;
-  border-radius: var(--radius-full);
-  background-color: var(--accent-light);
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  margin-left: var(--space-3);
-  margin-top: var(--space-1);
+// Long citation keys and identifiers must fit the available grid column.
+.pub-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+// Keep wide MathJax formulas within the abstract on narrow screens.
+.pub-abstract mjx-container,
+.pub-abstract mjx-container svg {
+  max-width: 100%;
 }
 
 // Selected publications on the home page: no list numbering
@@ -61,12 +60,10 @@
 
 // Collapsible bibtex/abstract
 .pub-collapse {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height var(--transition-slow);
+  display: none;
 
   &.show {
-    max-height: 1000px;
+    display: block;
     padding-top: var(--space-3);
   }
 
@@ -74,11 +71,11 @@
     background-color: var(--bg-secondary);
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
-    padding: var(--space-4);
+    padding: var(--space-4) var(--space-12) var(--space-4) var(--space-4);
     margin: var(--space-3) 0 0;
     font-size: 0.8125rem;
     white-space: pre-wrap;
-    word-wrap: break-word;
+    overflow-wrap: anywhere;
     color: var(--text-primary);
   }
 }

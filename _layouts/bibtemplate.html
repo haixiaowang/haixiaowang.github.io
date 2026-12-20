@@ -41,7 +41,6 @@
 <div class="pub-entry pub-with-thumb" data-pub-searchable>
   <div class="pub-thumb">{% if entry.preview %}<img src="{{ entry.preview | prepend: '/images/publications/' | relative_url }}" alt="" loading="lazy">{% endif %}</div>
   <div class="pub-body">
-  {% if entry.year %}<span class="year-badge">{{ entry.year }}</span>{% endif %}
   {% assign ref = ref | replace_first: ". (", " (" %}
 {% if entry.alphabetical == "true" %}{% assign ref = ref | replace_first: " (", ' <span class="author-order" title="Author names are listed in alphabetical order">(α–β)</span> (' %}{% endif %}
   <div class="text-justify">{{ ref }}</div>

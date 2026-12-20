@@ -147,7 +147,8 @@
 .selected-pubs .pub-with-thumb { display: block; }
 .selected-pubs .pub-thumb { display: none; }
 @media (max-width: 600px) {
-  .pub-with-thumb { grid-template-columns: 1fr; }
+  .pub-list-card, .selected-pubs { padding-inline: var(--space-4); }
+  .pub-with-thumb { grid-template-columns: minmax(0, 1fr); }
   .pub-thumb:empty { display: none; }
   .pub-thumb img { max-width: 260px; }
 }
