@@ -1,0 +1,11 @@
+{
+  "name": "haixiaowang.github.io",
+  "private": true,
+  "scripts": {
+    "format:check": "prettier --check --ignore-unknown --ignore-path ../.prettierignore workflows package.json package-lock.json ../.prettierrc"
+  },
+  "devDependencies": {
+    "@shopify/prettier-plugin-liquid": "1.10.0",
+    "prettier": "3.8.0"
+  }
+}

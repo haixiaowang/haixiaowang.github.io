@@ -4,43 +4,55 @@ on:
   workflow_run:
     workflows: [Deploy site]
     types: [completed]
+  workflow_call:
+
+permissions:
+  contents: read
 
 jobs:
   check-links-on-site:
-    # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#running-a-workflow-based-on-the-conclusion-of-another-workflow
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
-    # available images: https://github.com/actions/runner-images#available-images
+    # Deploy site also builds pull requests, but only pushes and manual runs publish.
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://${{ github.repository_owner }}.github.io
     steps:
-      - name: Checkout 🛎️
-        uses: actions/checkout@v4
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@v6
         with:
-          ruby-version: "3.2.2"
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
           bundler-cache: true
-      - name: Update _config.yml ⚙️
-        uses: fjogeleit/yaml-update-action@main
-        with:
-          commitChange: false
-          valueFile: "_config.yml"
-          changes: |
-            {
-              "giscus.repo": "${{ github.repository }}",
-              "baseurl": ""
-            }
-      - name: Install and Build 🔧
+
+      # Keep the production build and generated icon targets in sync with deploy.yml.
+      - name: Build the Jekyll site
+        env:
+          JEKYLL_ENV: production
         run: |
-          pip3 install --upgrade jupyter
-          export JEKYLL_ENV=production
-          bundle exec jekyll build
-      - name: Purge unused CSS 🧹
+          printf 'url: "%s"\nbaseurl: ""\n' "$SITE_URL" > "$RUNNER_TEMP/pages.yml"
+          bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/pages.yml"
+          touch _site/.nojekyll
+
+      - name: Generate browser and Apple touch icons
         run: |
-          npm install -g purgecss
-          purgecss -c purgecss.config.js
-      - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq librsvg2-bin imagemagick fonts-noto-cjk
+          rsvg-convert -w 180 -h 180 _site/favicon.svg -o _site/apple-touch-icon.png
+          for size in 16 32; do
+            rsvg-convert -w "$size" -h "$size" _site/favicon.svg -o "$RUNNER_TEMP/favicon-$size.png"
+          done
+          convert "$RUNNER_TEMP/favicon-16.png" "$RUNNER_TEMP/favicon-32.png" _site/favicon.ico
+
+      - name: Check local links and collect external URLs from rendered HTML
+        run: python3 .github/check_links.py > "$RUNNER_TEMP/external-links.txt"
+
+      - name: Check external links on pushes and pull requests
+        if: github.event_name != 'workflow_run'
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: true
-          # only check local links
-          args: --offline --remap '_site(/?.*)/assets/(.*) _site/assets/$2' --verbose --no-progress '_site/**/*.html'
+          failIfEmpty: true
+          args: --verbose --no-progress --max-concurrency 4 "${{ runner.temp }}/external-links.txt"

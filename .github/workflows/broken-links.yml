@@ -6,7 +6,11 @@ on:
       - master
       - main
     paths:
+      - ".github/check_links.py"
       - "assets/**"
+      - "images/**"
+      - "papers/**"
+      - "**.svg"
       - "**.html"
       - "**.js"
       - "**.liquid"
@@ -24,7 +28,11 @@ on:
       - master
       - main
     paths:
+      - ".github/check_links.py"
       - "assets/**"
+      - "images/**"
+      - "papers/**"
+      - "**.svg"
       - "**.html"
       - "**.js"
       - "**.liquid"
@@ -38,15 +46,9 @@ on:
       - "!.github/workflows/prettier.yml"
       - "!lighthouse_results/**"
 
+permissions:
+  contents: read
+
 jobs:
   link-checker:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
-        with:
-          fail: true
-          # removed md files that include liquid tags
-          args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
+    uses: ./.github/workflows/broken-links-site.yml
