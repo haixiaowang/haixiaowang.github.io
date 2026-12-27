@@ -24,7 +24,7 @@
   <link rel="preload" href="/assets/fonts/dm-sans-latin-normal-wght.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/assets/main.css?v=1797749086">
+  <link rel="stylesheet" href="/assets/main.css?v=1798334459">
   <meta name="theme-color" content="#4b2e83">
   <link rel="canonical" href="https://haixiaowang.github.io/news/">
   <!-- Deployment generates the ICO and Apple touch icon from favicon.svg. -->
@@ -120,6 +120,16 @@
 
       </svg>
     </a>
+    <div class="nav-tools d-flex align-items-center">
+      <button class="search-toggle" id="searchToggle" aria-label="Search site">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-search"></use></svg>
+      </button>
+      
+      <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+        <svg class="icon" aria-hidden="true" focusable="false" id="themeIcon"><use href="#icon-sun"></use></svg>
+      </button>
+      
+    </div>
     <button class="navbar-toggler" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -131,6 +141,14 @@
         </li>
         
         <li class="nav-item">
+          <a class="nav-link active" href="/news">News</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="/project">Projects</a>
+        </li>
+        
+        <li class="nav-item">
           <a class="nav-link" href="/publications">Research</a>
         </li>
         
@@ -138,21 +156,7 @@
           <a class="nav-link" href="/teaching">Teaching</a>
         </li>
         
-        <li class="nav-item">
-          <a class="nav-link active" href="/news">News</a>
-        </li>
-        
       </ul>
-      <div class="d-flex align-items-center" style="gap: var(--space-2);">
-        <button class="search-toggle" id="searchToggle" aria-label="Search site">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-search"></use></svg>
-        </button>
-        
-        <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
-          <svg class="icon" aria-hidden="true" focusable="false" id="themeIcon"><use href="#icon-sun"></use></svg>
-        </button>
-        
-      </div>
     </div>
   </div>
 </nav>
