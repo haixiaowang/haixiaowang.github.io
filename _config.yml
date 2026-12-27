@@ -47,10 +47,12 @@ analytics:
 # Each name is a page in _pages/. Add `label: Papers` to change the
 # navbar text without changing the URL.
 nav_pages:
+  - name: news
+  - name: project
+    label: Projects
   - name: publications
     label: Research
   - name: teaching
-  - name: news
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)

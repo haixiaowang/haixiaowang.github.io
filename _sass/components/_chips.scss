@@ -144,8 +144,6 @@
   border: 1px solid var(--border-color);
   background: #fff;
 }
-.selected-pubs .pub-with-thumb { display: block; }
-.selected-pubs .pub-thumb { display: none; }
 @media (max-width: 600px) {
   .pub-list-card, .selected-pubs { padding-inline: var(--space-4); }
   // Stack in normal flow so a long citation cannot set the column width.

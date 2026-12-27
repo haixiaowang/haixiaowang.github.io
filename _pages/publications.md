@@ -12,7 +12,6 @@ math: true
 
 
 
-<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
 
 <div class="pub-filters" markdown="0">
 <div class="pub-view-toggle" role="group" aria-label="Group papers">
